@@ -1,4 +1,4 @@
-# wormWiring
+# connectomeClass
 
 **What a neuron connects to, and what that says about what it does.**
 
